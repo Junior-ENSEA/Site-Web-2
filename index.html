@@ -4,10 +4,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="assets/images/favicon.ico" sizes="any">
-    <title>Association étudiante de conseil technique | Junior ENSEA</title>
-    <meta name="description" content="Junior ENSEA est l'association étudiante de conseil technique de l'ENSEA. Des élèves-ingénieurs réalisent vos études en électronique et numérique.">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
+    <meta name="theme-color" content="#071329">
+    <title>Études, prototypes et solutions numériques | Junior ENSEA</title>
+    <meta name="description" content="De l'étude de faisabilité au prototype : Junior ENSEA mobilise les compétences de l'ENSEA en électronique, embarqué, data, IA et logiciel.">
     <link rel="canonical" href="https://junior-ensea.fr/">
-    <link rel="stylesheet" href="assets/styles.css?v=20260705-19">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Junior ENSEA">
+    <meta property="og:title" content="Transformez vos projets techniques en solutions testables">
+    <meta property="og:description" content="Études, prototypes et solutions numériques en électronique, embarqué, data, IA et logiciel.">
+    <meta property="og:url" content="https://junior-ensea.fr/">
+    <meta property="og:image" content="https://junior-ensea.fr/assets/images/ensea-campus.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" href="assets/images/expertise-electronique-pcb.webp" type="image/webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/styles.css?v=20260712-1">
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -24,7 +35,7 @@
           <a href="prestations.html">Prestations</a>
           <a href="specialites.html">Expertises</a>
           <a href="equipe.html">La Junior</a>
-          <a class="nav-cta" href="contact.html">Contact</a>
+          <a class="nav-cta" href="contact.html">Votre projet</a>
         </nav>
       </div>
     </header>
@@ -32,30 +43,47 @@
     <main id="contenu" class="page-shell">
       <section class="home-hero">
         <div class="home-hero-inner">
-          <p class="hero-badge"><span class="hero-badge-dot"></span>Depuis 1984 · Association étudiante de conseil technique</p>
-          <h1>Junior ENSEA</h1>
-          <p class="home-hero-title">Des élèves-ingénieurs mobilisés sur vos enjeux électroniques et numériques.</p>
-          <p class="hero-lead">Un bureau d'études associatif pour cadrer, réaliser et restituer vos missions techniques.</p>
+          <p class="hero-badge"><span class="hero-badge-dot"></span>Bureau d'études étudiant depuis 1984</p>
+          <h1>Transformez vos projets techniques en solutions testables.</h1>
+          <p class="home-hero-title">De l'étude de faisabilité au prototype, nous mobilisons les compétences de l'ENSEA autour de votre objectif.</p>
+          <p class="hero-lead">Électronique, systèmes embarqués, data, IA et logiciel : une équipe ciblée, un interlocuteur unique et des livrables documentés.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="specialites.html">Découvrir nos expertises</a>
-            <a class="btn btn-secondary" href="contact.html">Demander un échange</a>
+            <a class="btn btn-primary" href="contact.html">Échanger sur mon projet</a>
+            <a class="btn btn-secondary" href="prestations.html">Explorer nos prestations</a>
           </div>
+          <p class="hero-reassurance"><span>Premier échange sans engagement</span><span>Intervention partout en France</span></p>
           <div id="chiffres" class="hero-stats" aria-label="Junior ENSEA en chiffres">
             <article class="hero-stat">
+              <strong><span data-counter="1000">1000</span><span aria-hidden="true">+</span></strong>
+              <p>Élèves-ingénieurs mobilisables</p>
+            </article>
+            <article class="hero-stat">
               <strong><span data-counter="1984">1984</span></strong>
-              <p>Année de création</p>
+              <p>Une expertise construite depuis</p>
             </article>
             <article class="hero-stat">
-              <strong><span data-counter="25">25</span></strong>
-              <p>Membres engagés</p>
-            </article>
-            <article class="hero-stat">
-              <strong><span data-counter="95">95</span><span aria-hidden="true">%</span></strong>
-              <p>De satisfaction</p>
+              <strong><span data-counter="98">98</span><span aria-hidden="true">%</span></strong>
+              <p>De satisfaction client</p>
             </article>
           </div>
           <a class="hero-scroll" href="#expertises" aria-label="Découvrir la suite de la page"><span></span>Défiler</a>
-          <a class="home-hero-source" href="https://www.ensea.fr/ecole/campus" target="_blank" rel="noopener noreferrer">Photo : ENSEA</a>
+        </div>
+        <div class="hero-board" aria-hidden="true">
+          <img src="assets/images/expertise-electronique-pcb.webp" alt="" decoding="async" fetchpriority="high">
+          <canvas class="hero-board-canvas"></canvas>
+        </div>
+      </section>
+
+      <section class="client-strip" aria-label="Quelques organisations qui nous ont fait confiance">
+        <div class="container client-strip-inner">
+          <p>Ils nous ont fait confiance</p>
+          <ul>
+            <li>Philharmonie de Paris</li>
+            <li>Safran</li>
+            <li>Société Générale</li>
+            <li>Valeo</li>
+            <li>EDF</li>
+          </ul>
         </div>
       </section>
 
@@ -63,17 +91,17 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">Notre socle technique</p>
-              <h2 id="specialites-title">Des expertises issues du cœur de formation de l'ENSEA.</h2>
+              <p class="eyebrow">Une chaîne de compétences complète</p>
+              <h2 id="specialites-title">Du capteur à la donnée, une même équipe autour de votre système.</h2>
             </div>
             <p>
-              Notre différence repose sur la capacité à relier le matériel, le signal, les données et les communications au sein d'un même système.
+              Notre force : relier le matériel, le signal, les données et les communications pour éviter les silos techniques.
             </p>
           </div>
           <div class="core-specialties">
             <article class="core-specialty">
               <span class="feature-icon-box"><svg class="feature-icon" aria-hidden="true"><use href="assets/icons.svg#electronics"></use></svg></span>
-              <h3>Electronique et systèmes embarqués</h3>
+              <h3>Électronique et systèmes embarqués</h3>
               <p>Cartes électroniques, microcontrôleurs, capteurs, firmware, objets connectés et protocoles de test.</p>
             </article>
             <article class="core-specialty">
@@ -104,21 +132,53 @@
             <article class="home-offer">
               <h3>Cadrer une innovation</h3>
               <p>Évaluer une idée, réduire les incertitudes et formaliser le besoin avant d'investir dans sa réalisation.</p>
-              <a class="home-offer-link" href="prestations.html#cadrer">Découvrir</a>
+              <a class="home-offer-link" href="prestations.html#cadrer">Voir l'offre de cadrage</a>
             </article>
             <article class="home-offer">
               <h3>Concevoir un système intelligent</h3>
               <p>Transformer un besoin défini en preuve de concept, prototype ou outil fonctionnel et documenté.</p>
-              <a class="home-offer-link" href="prestations.html#concevoir">Découvrir</a>
+              <a class="home-offer-link" href="prestations.html#concevoir">Voir l'offre de conception</a>
             </article>
             <article class="home-offer">
               <h3>Optimiser un système existant</h3>
               <p>Diagnostiquer un produit, un processus ou un système numérique et proposer des améliorations mesurables.</p>
-              <a class="home-offer-link" href="prestations.html#optimiser">Découvrir</a>
+              <a class="home-offer-link" href="prestations.html#optimiser">Voir l'offre d'optimisation</a>
             </article>
           </div>
           <div class="section-actions" style="margin-top: 28px;">
             <a class="btn btn-dark" href="prestations.html">Voir toutes les prestations</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section audience-section editorial-section" data-word="VOTRE CONTEXTE" aria-labelledby="audience-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Un accompagnement adapté</p>
+              <h2 id="audience-title">Votre contexte définit notre point de départ.</h2>
+            </div>
+            <p>Vous n'avez pas besoin d'arriver avec un cahier des charges finalisé : nous commençons par clarifier le résultat utile.</p>
+          </div>
+          <div class="audience-grid">
+            <article class="audience-card">
+              <span>01</span>
+              <h3>Startup &amp; porteur de projet</h3>
+              <p>Valider une idée, arbitrer les choix et construire un premier démonstrateur sans surdimensionner la solution.</p>
+              <a href="prestations.html#cadrer">Réduire les incertitudes</a>
+            </article>
+            <article class="audience-card">
+              <span>02</span>
+              <h3>PME &amp; industrie</h3>
+              <p>Prototyper, instrumenter ou automatiser un système avec des livrables exploitables par vos équipes.</p>
+              <a href="prestations.html#concevoir">Passer à une solution testable</a>
+            </article>
+            <article class="audience-card">
+              <span>03</span>
+              <h3>Laboratoire &amp; équipe R&amp;D</h3>
+              <p>Explorer un sujet ciblé, traiter des données ou développer un outil pour accélérer une preuve de concept.</p>
+              <a href="prestations.html#optimiser">Accélérer une expérimentation</a>
+            </article>
           </div>
         </div>
       </section>
@@ -196,18 +256,29 @@
         </div>
       </section>
 
-      <section class="section alt editorial-section" data-word="PARTENAIRES" aria-labelledby="partenaires-title">
-        <div class="container partners-layout">
-          <div>
-            <p class="eyebrow">Nos partenaires</p>
-            <h2 id="partenaires-title">Des partenaires engagés à nos côtés.</h2>
+      <section class="section alt proof-section editorial-section" data-word="CONFIANCE" aria-labelledby="partenaires-title">
+        <div class="container proof-layout">
+          <div class="proof-heading">
+            <p class="eyebrow">La confiance se construit sur les livrables</p>
+            <h2 id="partenaires-title">Un cadre exigeant, du premier échange à la restitution.</h2>
+            <p>Chaque mission est cadrée, contractualisée et suivie par Junior ENSEA. Vous validez les jalons avant la remise de livrables documentés.</p>
           </div>
-          <div class="partners-list" aria-label="Partenaires de Junior ENSEA">
-            <a class="partner-item" href="https://group.bnpparibas/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/images/partner-bnp-paribas.svg" alt="BNP Paribas">
-            </a>
-            <div class="partner-item partner-ensi" aria-label="ENSI Junior Entreprise">
-              <img src="assets/images/partner-ensi.png" alt="ENSI Junior Entreprise">
+          <figure class="client-quote">
+            <blockquote>« Le livrable correspond très bien à mon besoin. »</blockquote>
+            <figcaption>
+              <strong>Sandie Leconte</strong>
+              <span>Ingénieure de recherche · Philharmonie de Paris</span>
+            </figcaption>
+          </figure>
+          <div class="partners-panel">
+            <p>Partenaires de Junior ENSEA</p>
+            <div class="partners-list" aria-label="Partenaires de Junior ENSEA">
+              <a class="partner-item" href="https://group.bnpparibas/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/partner-bnp-paribas.svg" alt="BNP Paribas" loading="lazy">
+              </a>
+              <div class="partner-item partner-ensi" aria-label="ENSI Junior Entreprise">
+                <img src="assets/images/partner-ensi.png" alt="ENSI Junior Entreprise" loading="lazy">
+              </div>
             </div>
           </div>
         </div>
@@ -222,7 +293,11 @@
               Décrivez votre besoin, même s'il n'est pas encore parfaitement cadré. Nous reviendrons vers vous
               pour qualifier le périmètre et identifier la meilleure offre.
             </p>
-            <p><a href="prestations.html">Comparer les prestations</a></p>
+            <div class="direct-contact-list">
+              <a href="mailto:contact@juniorensea.fr"><span>Email</span><strong>contact@juniorensea.fr</strong></a>
+              <a href="tel:+33783821686"><span>Téléphone</span><strong>+33 (0)7 83 82 16 86</strong></a>
+              <a href="https://www.linkedin.com/company/junior-ensea/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Suivre Junior ENSEA</strong></a>
+            </div>
           </div>
           <form class="card contact-form home-contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-formspree>
             <input type="hidden" name="_subject" value="Nouveau contact depuis le site Junior ENSEA">
@@ -253,8 +328,8 @@
                 <textarea id="home-message" name="message" required></textarea>
               </div>
             </div>
-            <button class="btn btn-dark" type="submit">Envoyer la demande</button>
-            <p class="form-note">Vos informations sont utilisées uniquement pour qualifier votre demande et vous recontacter.</p>
+            <button class="btn btn-dark" type="submit">Recevoir un premier retour</button>
+            <p class="form-note">Vos informations servent uniquement à qualifier votre demande et vous recontacter. <a href="mentions-legales.html#donnees-personnelles">En savoir plus</a>.</p>
             <p class="form-status" aria-live="polite"></p>
           </form>
         </div>
@@ -266,7 +341,7 @@
             <p class="eyebrow">Une idée, un besoin, une problématique ?</p>
             <h2>Votre projet commence ici.</h2>
           </div>
-          <a class="btn btn-light" href="contact.html">Nous contacter</a>
+          <a class="btn btn-light" href="contact.html">Échanger sur mon projet</a>
         </div>
       </section>
     </main>
@@ -276,6 +351,7 @@
         <div>
           <img class="footer-logo" src="assets/images/junior-ensea-logo-white.png" alt="Junior ENSEA">
           <p>Junior ENSEA accompagne les organisations dans leurs projets techniques, de l'étude au prototype.</p>
+          <p class="footer-contact-links"><a href="mailto:contact@juniorensea.fr">contact@juniorensea.fr</a><a href="tel:+33783821686">+33 (0)7 83 82 16 86</a></p>
         </div>
         <div>
           <h2>Navigation</h2>
@@ -303,6 +379,7 @@
       </div>
     </footer>
 
-    <script src="assets/main.js?v=20260705-4"></script>
+    <script src="assets/main.js?v=20260712-1"></script>
+    <script src="assets/hero-board.js?v=20260712-1"></script>
   </body>
 </html>

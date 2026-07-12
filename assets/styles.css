@@ -4504,3 +4504,78 @@ h4 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Homepage hero: visible electronic board with a lightweight signal layer */
+.home-hero {
+  overflow: hidden;
+  background: #071329;
+}
+
+.home-hero::before {
+  z-index: 1;
+  background:
+    linear-gradient(90deg, #071329 0%, rgba(7, 19, 41, 0.98) 39%, rgba(7, 19, 41, 0.72) 57%, rgba(7, 19, 41, 0.16) 100%),
+    linear-gradient(0deg, rgba(7, 19, 41, 0.68), transparent 48%);
+}
+
+.hero-board {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: min(58vw, 980px);
+  pointer-events: none;
+}
+
+.hero-board::before,
+.hero-board::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  content: "";
+}
+
+.hero-board::before {
+  background: linear-gradient(90deg, #071329 0%, rgba(7, 19, 41, 0.28) 33%, transparent 72%);
+}
+
+.hero-board::after {
+  background: linear-gradient(135deg, rgba(47, 183, 213, 0.12), transparent 46%, rgba(92, 72, 160, 0.2));
+}
+
+.hero-board img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: brightness(0.72) contrast(1.12) saturate(0.92);
+}
+
+.hero-board-canvas {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.78;
+  mix-blend-mode: screen;
+}
+
+@media (max-width: 900px) {
+  .hero-board { width: 72vw; opacity: 0.72; }
+  .home-hero::before {
+    background: linear-gradient(90deg, #071329 0%, rgba(7, 19, 41, 0.96) 52%, rgba(7, 19, 41, 0.46) 100%);
+  }
+}
+
+@media (max-width: 620px) {
+  .hero-board { width: 100%; opacity: 0.36; }
+  .hero-board-canvas { opacity: 0.48; }
+  .home-hero::before {
+    background: linear-gradient(90deg, rgba(7, 19, 41, 0.96), rgba(7, 19, 41, 0.72));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-board-canvas { display: none; }
+}
